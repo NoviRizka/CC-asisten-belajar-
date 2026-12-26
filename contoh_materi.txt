@@ -1,0 +1,9 @@
+Cloud Computing dan Docker
+
+Cloud computing adalah layanan komputasi melalui internet, seperti server, penyimpanan, database, dan jaringan, yang dibayar sesuai pemakaian. Tiga model layanan utamanya adalah IaaS (Infrastructure as a Service), PaaS (Platform as a Service), dan SaaS (Software as a Service). Keuntungannya antara lain skalabilitas, efisiensi biaya, dan akses dari mana saja.
+
+Docker adalah platform untuk membungkus aplikasi beserta seluruh kebutuhannya ke dalam container. Container berbeda dari mesin virtual karena berbagi kernel dengan sistem operasi host, sehingga lebih ringan dan lebih cepat dijalankan. Sebuah image adalah template read-only untuk membuat container. Dockerfile adalah berkas berisi instruksi untuk membangun image. Docker Hub adalah registry publik tempat image dibagikan dan diunduh.
+
+Perintah penting: docker build membuat image dari Dockerfile, docker run menjalankan container dari image, docker push mengunggah image ke registry, dan docker pull mengunduh image dari registry. Opsi -p memetakan port host ke port container, sedangkan -v memasang volume agar data tidak hilang saat container dihapus.
+
+Docker Compose memungkinkan beberapa container didefinisikan dan dijalankan bersama melalui satu berkas YAML. Cukup jalankan docker compose up untuk menghidupkan seluruh layanan.
